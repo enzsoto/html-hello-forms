@@ -1,58 +1,52 @@
-header{
-    width: 100%;
-    gap: 10px 0px;
-}
-
-header h1 {
-    background-color: white;
-    margin: 0px auto 50px auto;
-    width: 500px;
-}
-
-.secondWrapper {
-    background-color: lightgrey;
-    padding: 30px;
-}
-.postcard {
-    width: 500px;
-    height: 450px;
+.container-form {
+    width: 700px;
+    height: 700px;
     margin: auto;
-    padding-bottom: 150px;
-
+    border: 1px solid gray;
 }
 
-.postcard-header {
-    display: flex;
-    background-color: white;
-    justify-content: space-between;
-    padding: 0px 5px 0px 5px;
-}
-
-.postcard-header h1 {
-    font-size: 20px;
-}
-
-.postcard-header div {
-    margin: auto 0px auto auto;
-}
-
-.postcard-body {
+.container-form .form-header {
     width: 100%;
-    height: 100%;
 }
 
-.postcard-body img{
-    height: 100%;
+.container-form .form-header .form-title {
     width: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.postcard-footer {
-    background-color: aqua;
-}
-
-.postcard-footer p {
+    background-color: lightgray;
     margin: 0;
+    padding: 15px;
+    box-sizing: border-box;
+    border-bottom: 1px solid gray;
+}
+
+.container-form .form-body {
+    box-sizing: border-box;
+    padding: 15px;
+    width: 100%;
+}
+
+.fieldset-tc-data {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.container-form .form-tc-data {
+    display: flex;
+}
+
+.container-form .form-tc-data .card-number{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.container-form .form-tc-data .label-card {
+    margin-bottom: 5px;
+}
+
+.container-form .form-tc-data input {
     padding: 5px;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+    margin-right: 15px;
 }

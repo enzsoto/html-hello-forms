@@ -1,57 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-	<head>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<title>4Geeks Academy</title>
-		<link rel="stylesheet" href="styles.css" />
-	</head>
 
-	<body>
-		<div class="wrapper">
-            <header>
-                <h1>Breathe Code Photo Feed</h1>
-            </header>
-			<div class="secondWrapper">
-                <div class="postcard">
-                    <div class="postcard-header">
-                        <h1>My first photo</h1>
-                        <div>fecha</div> 
-                    </div>
-                    <div class="postcard-body">
-                        <img src="./img/perro-feliz.png" alt="">
-                    </div>
-                    <div class="postcard-footer">
-                        <p>Intento de postcard jaja</p>
-                    </div>
-                </div>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Form Example</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+    integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
 
-                <div class="postcard">
-                    <div class="postcard-header">
-                        <h1>My first photo</h1>
-                        <div>fecha</div> 
-                    </div>
-                    <div class="postcard-body">
-                        <img src="./img/perro-feliz.png" alt="">
-                    </div>
-                    <div class="postcard-footer">
-                        <p>El mismo perro</p>
-                    </div>
+<body>
+  <div class="container-fluid">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <div class="card">
+            <div class="card-header">
+              <h3>Payment for example</h3>
+            </div>
+            <div class="card-body">
+              <div class="row">
+                <div class="col-12">
+                  <div class="alert alert-danger" role="alert">
+                    Some fields are missing
+                  </div>
                 </div>
+              </div>
+              <fieldset>
+                <div class="row  mb-3">
+                  <div class="col-5">
+                    <label for="cardnumber" class="form-label">Card #</label>
+                    <input type="text" id="cardnumber" class="form-control" placeholder="XXXXXXXXXXXXXXXX"
+                      maxlength="16" />
+                  </div>
+                  <div class="col-3">
+                    <label for="cvc" class="form-label">CVC #</label>
+                    <input type="text" id="cvc" class="form-control" placeholder="0000" maxlength="4" />
+                  </div>
+                  <div class="col-4">
+                    <label for="amount" class="form-label">Amount</label>
+                    <div class="col-12 d-flex align-items-center">
+                      <i class="fa-solid fa-dollar-sign"></i>
+                      <input type="text" id="amount" class="form-control" placeholder="Amount" maxlength="7" />
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-6">
+                    <div class="col-12 mb-3">
+                      <label for="firs-name" class="form-label">
+                        First Name
+                      </label>
+                      <input type="text" id="first-name" class="form-control" placeholder="XXXXXXXXXXXXXXXX"
+                        maxlength="16" />
+                    </div>
+                    <div class="col-12 mb-3">
+                      <label for="city" class="form-label">City</label>
+                      <input type="text" id="city" class="form-control" placeholder="XXXXXXXXXXXXXXXX" maxlength="16" />
+                    </div>
+                    <div class="col-12">
+                      <div class="col-6">
+                        <label for="last-name" class="form-label">
+                          We accept:
+                        </label>
+                        <div class="input-group">
+                          <div class="input-group-text bg-secondary text-white">
+                            <input class="form-check-input mt-0 m-1" type="radio" value="1"
+                              aria-label="Radio button for following text input">
+                            <i class="fa-brands fa-cc-mastercard mt-0 m-1"></i>
+                            <input class="form-check-input mt-0 m-1" type="radio" value="2"
+                              aria-label="Radio button for following text input">
+                            <i class="fa-brands fa-cc-visa mt-0 m-1"></i>
+                            <input class="form-check-input mt-0 m-1" type="radio" value="3"
+                              aria-label="Radio button for following text input">
+                            <i class="fa-brands fa-cc-diners-club mt-0 m-1"></i>
+                            <input class="form-check-input mt-0 m-1" type="radio" value="3"
+                              aria-label="Radio button for following text input">
+                            <i class="fa-brands fa-cc-amex mt-0 m-1"></i>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="col-12 mb-3">
+                      <label for="last-name" class="form-label">
+                        Last Name
+                      </label>
+                      <input type="text" id="last-name" class="form-control" maxlength="16" />
+                    </div>
+                    <div class="row">
+                      <div class="col-6">
+                        <div class="col-12 mb-3">
+                          <label for="state" class="form-label">
+                            State
+                          </label>
+                          <select class="form-select">
+                            <option value="1" selected>Pick a state</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="col-6">
+                        <div class="col-12 mb-3">
+                          <label for="postal-code" class="form-label">
+                            Postal Code
+                          </label>
+                          <input type="text" id="postal-code" class="form-control" maxlength="16" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <label for="message-text" class="form-label">
+                        Message
+                      </label>
+                      <textarea name="message-text" id="message-text" class="form-control"
+                        style="height: 100px;"></textarea>
+                      <div class="form-floating">
+                        <input type="text" readonly class="form-control-plaintext" id="floatingEmptyPlaintextInput">
+                        <label for="floatingEmptyPlaintextInput">Add any notes here.</label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+            <div class="card-footer d-flex justify-content-end">
+              <button type="button" class="btn btn-secondary me-2">
+                Send
+              </button>
+              <button type="button" class="btn btn-primary">Cancel</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
 
-                <div class="postcard">
-                    <div class="postcard-header">
-                        <h1>My first photo</h1>
-                        <div>fecha</div> 
-                    </div>
-                    <div class="postcard-body">
-                        <img src="./img/perro-feliz.png" alt="">
-                    </div>
-                    <div class="postcard-footer">
-                        <p>El mismo perro</p>
-                    </div>
-                </div>
-			</div>
-		</div>
-	</body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+    integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
 </html>
